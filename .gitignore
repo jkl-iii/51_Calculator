@@ -1,0 +1,53 @@
+# VS Code
+/.vscode/launch.json
+/.vscode/settings.json
+/.vscode/tasks.json
+/.vscode/c_cpp_properties.json
+
+# Eclipse/EIDE project settings
+/.settings
+/.eide/log
+/.eide.usr.ctx.json
+
+# EIDE build output
+/.eide/*.log
+/.eide/debug
+/.eide/release
+
+# Project output directories
+/build
+/bin
+/obj
+/out
+
+# Build artifacts
+/build/**
+!build/.gitkeep
+*.hex
+*.bin
+*.elf
+*.map
+*.lnp
+*.objlist
+*.map.old
+*.map.view
+
+# Log files
+*.log
+/compiler.log
+/unify_builder.log
+
+# EIDE template files
+*.ept
+*.eide-template
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE specific files
+/.eide/eide.yml
+/.eide/files.options.yml
